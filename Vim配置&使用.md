@@ -22,3 +22,13 @@ Welcome to the Tools-Learning wiki!
       + let g:pydiction_location='~/.vim/after/ftplugin/pydiction/complete-dict'
 
 >参考链接：[Vim编写Python自动补全](http://www.linuxidc.com/Linux/2014-04/99669.htm)
+
+### Vim中文帮助文档
++ 下载
+   + [Vim Documentation Chinese Version](http://en.sourceforge.jp/projects/sfnet_vimcdoc/downloads/vimcdoc/1.5.0/vimcdoc-1.5.0.tar.gz/)
++ 内容加载
+   + 解压：tar -zxvf vimcdoc-1.5.0.tar.gz
+   + 解压后其中有个doc文件夹, 将其中的内容全部复制到~/.vim/doc, 或者vim安装目录下的doc目录中, 此时vim中的help信息已经是中文的了
++ 注意
+   + 如果无法显示中文, 在~/.vimrc中增加下面这句试试: set helplang=cn
+   + 帮助文件的文本是utf-8编码的, 如果想用vim直接查看, 需要在~/.vimrc中设置: set encoding=utf-8
