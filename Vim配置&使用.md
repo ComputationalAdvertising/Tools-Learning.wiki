@@ -25,10 +25,10 @@ Welcome to the Tools-Learning wiki!
 
 ### Vim中文帮助文档
 + 下载
-   + [Vim Documentation Chinese Version](http://sourceforge.net/projects/vimcdoc/files/latest/download?source=top3_dlp_t5)
+   + [Vim Documentation Chinese Version](http://sourceforge.net/projects/vimcdoc/files/vimcdoc/1.8.0/vimcdoc-1.8.0.tar.gz)
 + 内容加载
-   + 解压：tar -zxvf vimcdoc-1.9.0.tar.gz
-   + 解压后其中有个doc文件夹, 将其中的内容全部复制到~/.vim/doc, 或者vim安装目录下的doc目录中, 此时vim中的help信息已经是中文的了
+   + 解压：tar -zxvf vimcdoc-1.8.0.tar.gz
+   + 进入目录，阅读INSTALL文件，执行./vimcdoc.sh -i 脚本会根据vim路径自动安装doc，安装完成后，可在vim中输入':help ff'验证是否是中文
 + 注意
    + 如果无法显示中文, 在~/.vimrc中增加下面这句试试: set helplang=cn
    + 帮助文件的文本是utf-8编码的, 如果想用vim直接查看, 需要在~/.vimrc中设置: set encoding=utf-8
