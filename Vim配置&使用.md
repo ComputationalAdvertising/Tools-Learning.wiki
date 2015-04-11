@@ -51,8 +51,19 @@ Welcome to the Tools-Learning wiki!
 ###高效的浏览代码：Taglist
 
 + 功能
-   + 高效地浏览源码, 其功能就像vc中的workpace, 那里面列出了当前文件中的所有宏,全局变量, 函数名等.
+   + 高效地浏览源码, 其功能就像vc中的workspace, 那里面列出了当前文件中的所有宏,全局变量, 函数名等.
 + 下载&安装
    + 地址：[taglist_46](http://sourceforge.net/projects/vim-taglist/files/vim-taglist/)
    + 解压的两个文件taglist.vim 和 taglist.txt 分别放到$HOME/.vim/plugin 和 $HOME/.vim/doc 目录中.
    + ${HOME}/.vimrc中添加taglist配置项，具体配置可见：[vim中taglist配置与使用](http://blog.csdn.net/g_brightboy/article/details/16843899)
+
+### Cscope
++ 功能
+   + 
++ 下载与安装
+   + 地址：[cscope_15.8](http://sourceforge.net/projects/cscope/postdownload?source=dlp)
+   + 安装同ctags，在root权限下
+
+
+### 主要参考链接
+> [手把手教你把Vim改装成一个IDE编程环境(图文)](http://blog.csdn.net/wooin/article/details/1858917)
