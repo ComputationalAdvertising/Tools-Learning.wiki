@@ -1,0 +1,12 @@
+Welcome to the Tools-Learning wiki!
+### Vim配置与使用
+####安装python插件
++ 下载插件包
+   + 地址：https://github.com/vim-scripts/Pydiction
+   + git clone https://github.com/rkulla/pydiction.git
++ 三个主要文件
+   + python_pydiction.vim    # vim插件
+   + complete_dict           # python关键字与模块列表
+   + pydiction.py            # python脚本，可以添加更多模块
+> 说明：通过修改complete_dict和pydiction.py文件，可添加额外模块的补全功能
++ 配置
