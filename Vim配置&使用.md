@@ -10,4 +10,5 @@ Welcome to the Tools-Learning wiki!
    + pydiction.py            # python脚本，可以添加更多模块
 
 > 说明：通过修改complete_dict和pydiction.py文件，可添加额外模块的补全功能
+
 + 配置
