@@ -46,3 +46,11 @@ Welcome to the Tools-Learning wiki!
 
 + 使用ctags工具
    + 在源代码文件/src/处（or上层目录）执行ctags -R,会声称一个tags文件，即索引文件。打开/src/目录下的源文件，光标在调用函数位置，"ctrl + ]" 即可显示调用函数的原函数，"ctrl + T"即可从原函数处回到调用位置。
+
+###高效的浏览代码：Taglist
+
++ 功能
+   + 高效地浏览源码, 其功能就像vc中的workpace, 那里面列出了当前文件中的所有宏,全局变量, 函数名等.
++ 下载&安装
+   + 地址：[taglist_46](http://sourceforge.net/projects/vim-taglist/files/vim-taglist/)
+   + 
