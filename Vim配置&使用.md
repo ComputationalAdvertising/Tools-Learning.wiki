@@ -41,6 +41,7 @@ Welcome to the Tools-Learning wiki!
    + 解压，进入ctags-5.8，分别执行：./configure, make, make install
    + 默认安装在/usr/local/bin/*目录下，在~/.profile中添加 export PATH="/usr/local/bin:/usr/local/sbin:$PATH"
    + 执行 source ~/.profile, 验证 ctags --version,  如果是5.8版本，说明安装成功
+   + 在${HOME}/.vimrc中添加ctags路径： let Tlist_Ctags_Cmd="/usr/local/bin/ctags"
 
 >Notion:因为mac自带的ctags程序（在/usr/bin目录下）不是exuberant ctags，因此，最初`which ctags`时，显示的是'/usr/bin', 因此需要将ctags的默认路径切换为刚安装的/usr/local/bin上，否则执行错误。
 
@@ -53,4 +54,5 @@ Welcome to the Tools-Learning wiki!
    + 高效地浏览源码, 其功能就像vc中的workpace, 那里面列出了当前文件中的所有宏,全局变量, 函数名等.
 + 下载&安装
    + 地址：[taglist_46](http://sourceforge.net/projects/vim-taglist/files/vim-taglist/)
-   + 
+   + 解压的两个文件taglist.vim 和 taglist.txt 分别放到$HOME/.vim/plugin 和 $HOME/.vim/doc 目录中.
+   + ${HOME}/.vimrc中添加taglist配置项，具体配置可见：[vim中taglist配置与使用](http://blog.csdn.net/g_brightboy/article/details/16843899)
