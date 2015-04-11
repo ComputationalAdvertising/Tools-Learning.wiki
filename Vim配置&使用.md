@@ -32,3 +32,18 @@ Welcome to the Tools-Learning wiki!
 + 注意
    + 如果无法显示中文, 在~/.vimrc中增加下面这句试试: set helplang=cn
    + 帮助文件的文本是utf-8编码的, 如果想用vim直接查看, 需要在~/.vimrc中设置: set encoding=utf-8
+
+### Vim中实现跳转：ctags使用
+>在vim中，经常希望查看调用函数、变量、类等的原始位置，此时可以使用ctags工具。
+>tags文件是由ctags程序产生的一个索引文件, ctags程序其是叫"Exuberant Ctags", 是Unix上面ctags程序的替代品, 并且比它功能强大, 是大多数Linux发行版上默认的ctags程序. 那么tags文件是做什么用的呢? 如果你在读程序时看了一个函数调用, 或者一个变量, 或者一个宏等等, 你想知道它们的定义在哪儿, 怎么办呢? 用grep? 那会搜出很多不相干的地方. 现在流行用是的"Ctrl-]", 谁用谁知道呀, 当光标在某个函数或变量上时, 按下"Ctrl+]", 光标会自动跳转到其定义处, 使用"Ctrl+T" 退回原处。可在":help usr_29" 中查看使用方法。
+
++ 下载&安装
+   + 下载 [ctags-5.8.tar.gz](http://sourceforge.net/projects/ctags/files/ctags/5.8/ctags-5.8.tar.gz/download?use_mirror=jaist)
+   + 解压，进入ctags-5.8，分别执行：./configure, make, make install
+   + 默认安装在/usr/local/bin/*目录下，在~/.profile中添加 export PATH="/usr/local/bin:/usr/local/sbin:$PATH"
+   + 执行 source ~/.profile, 验证 ctags --version,  如果是5.8版本，说明安装成功
+
+>Notion: mac系统自身默认安装了一个ctags简易版本，在/usr/bin目录下，因此，最初`which ctags`时，显示的是'/usr/bin', 因此需要将ctags的默认路径切换为刚安装的/usr/local/bin上，否则执行错误。
+
++ 使用ctags工具
+   + 在源代码文件/src/处（or上层目录）执行ctags -R,会声称一个tags文件，即索引文件。打开/src/目录下的源文件，光标在调用函数位置，"ctrl + ]" 即可显示调用函数的原函数，"ctrl + T"即可从原函数处回到调用位置。
