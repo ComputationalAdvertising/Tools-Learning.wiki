@@ -23,6 +23,8 @@ Welcome to the Tools-Learning wiki!
 
 >参考链接：[Vim编写Python自动补全](http://www.linuxidc.com/Linux/2014-04/99669.htm)
 
+#### C/C++自动补全插件：OmniCppComplete
++ 
 ### Vim中文帮助文档
 + 下载
    + [Vim Documentation Chinese Version](http://sourceforge.net/projects/vimcdoc/files/vimcdoc/1.8.0/vimcdoc-1.8.0.tar.gz)
