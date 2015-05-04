@@ -22,7 +22,7 @@
 
 + 安装homebrew
    + mac自带ruby脚本功能，一句话搞定
-   + ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)”
+   + ```ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"```
 
 + 安装nodejs
    + 使用brew命令：brew install node
