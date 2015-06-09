@@ -1,5 +1,9 @@
 Welcome to the Tools-Learning wiki!
 ### Vim配置与使用
+
+#### 安装scala插件
++ 参考链接：[vim中安装scala插件](http://blog.csdn.net/chenxingzhen001/article/details/25873095)
+
 #### 安装python插件
 + 下载插件包
    + 地址：https://github.com/vim-scripts/Pydiction
